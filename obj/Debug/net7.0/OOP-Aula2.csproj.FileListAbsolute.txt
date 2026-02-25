@@ -1,0 +1,14 @@
+E:\JoaoGabriel\Csharp\OOP-Aula2\bin\Debug\net7.0\OOP-Aula2.exe
+E:\JoaoGabriel\Csharp\OOP-Aula2\bin\Debug\net7.0\OOP-Aula2.deps.json
+E:\JoaoGabriel\Csharp\OOP-Aula2\bin\Debug\net7.0\OOP-Aula2.runtimeconfig.json
+E:\JoaoGabriel\Csharp\OOP-Aula2\bin\Debug\net7.0\OOP-Aula2.dll
+E:\JoaoGabriel\Csharp\OOP-Aula2\bin\Debug\net7.0\OOP-Aula2.pdb
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\OOP-Aula2.GeneratedMSBuildEditorConfig.editorconfig
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\OOP-Aula2.AssemblyInfoInputs.cache
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\OOP-Aula2.AssemblyInfo.cs
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\OOP-Aula2.csproj.CoreCompileInputs.cache
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\OOP-Aula2.dll
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\refint\OOP-Aula2.dll
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\OOP-Aula2.pdb
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\OOP-Aula2.genruntimeconfig.cache
+E:\JoaoGabriel\Csharp\OOP-Aula2\obj\Debug\net7.0\ref\OOP-Aula2.dll
